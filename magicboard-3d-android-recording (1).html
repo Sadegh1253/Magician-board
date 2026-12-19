@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#10172c">
+<title>MagicBoard 3D | تخته جادویی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#0b1020;--panel:#151e35;--panel2:#1d2945;--text:#eef3ff;--muted:#9ba9c7;--cyan:#51e1df;--purple:#9d83ff;--pink:#ff82b2;--line:#2c3959;--shadow:0 18px 55px #02061780}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 5%,#27336b 0,transparent 35%),radial-gradient(ellipse at 85% 20%,#183e53 0,transparent 30%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;border:0;color:inherit}.hidden{display:none!important}.app{max-width:1500px;margin:auto;padding:22px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,var(--cyan),var(--purple));display:grid;place-items:center;color:#111a31;font-size:25px;box-shadow:0 8px 25px #51e1df55}.brand h1{font-size:20px;margin:0;font-weight:900}.brand small{color:var(--muted)}.top-actions{display:flex;gap:9px;flex-wrap:wrap}.btn{padding:10px 15px;border-radius:13px;background:var(--panel2);border:1px solid var(--line);transition:.2s;font-size:13px}.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}.btn.primary{background:linear-gradient(120deg,#55ddd8,#8e7aff);color:#10172c;font-weight:800;border:0}.btn.danger{background:#54263c;border-color:#873d5d}.hero{position:relative;overflow:hidden;padding:38px;border:1px solid #ffffff1b;border-radius:28px;background:linear-gradient(115deg,#202c4cdd,#17233bdd);box-shadow:var(--shadow);margin-bottom:24px}.hero:after{content:"✦";position:absolute;left:8%;top:-50px;font-size:220px;color:#ffffff09;transform:rotate(15deg)}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1px}.hero h2{font-size:clamp(26px,4vw,44px);line-height:1.35;margin:10px 0}.hero p{color:#bac6df;max-width:650px;line-height:2}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:25px;color:#c1cce3;font-size:12px}.stats b{color:white;font-size:17px;margin-left:5px}.section-title{display:flex;align-items:end;justify-content:space-between;margin:26px 2px 14px}.section-title h3{margin:0;font-size:18px}.section-title span{color:var(--muted);font-size:12px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.feature{padding:20px;border-radius:20px;background:linear-gradient(145deg,#1d2945,#121a2d);border:1px solid var(--line);box-shadow:0 10px 25px #0002;cursor:pointer;transition:.25s}.feature:hover{transform:translateY(-5px);border-color:#6edbd7}.feature .ico{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:#ffffff12;margin-bottom:12px}.feature h4{margin:0 0 6px}.feature p{color:var(--muted);font-size:12px;line-height:1.8;margin:0}.workspace{margin-top:24px;background:#111a2e;border:1px solid var(--line);border-radius:23px;padding:14px;box-shadow:var(--shadow)}.workhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:4px 4px 13px}.workhead h3{margin:0;font-size:16px}.tools{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.tool{padding:8px 11px;background:#202c48;border:1px solid #344260;border-radius:11px;font-size:12px}.tool.active{background:#4b4a85;border-color:#a28bff}.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:11px;background:#1a2540;border-radius:15px;margin-bottom:10px}.toolbar label{font-size:11px;color:var(--muted)}.toolbar select,.toolbar input[type=number]{background:#0f172a;color:white;border:1px solid #405071;border-radius:9px;padding:7px;max-width:125px}.toolbar input[type=color]{width:34px;height:31px;border:0;background:none;padding:0}.symbolgroup{display:flex;gap:5px;flex-wrap:wrap}.symbol{padding:5px 9px;background:#293653;border-radius:8px;font-size:14px}.canvas-wrap{position:relative;height:min(67vh,680px);min-height:360px;background:#fff;border-radius:14px;overflow:hidden;touch-action:pan-y}.canvas-wrap.gridbg{background-color:#fff;background-image:linear-gradient(#e6ebf4 1px,transparent 1px),linear-gradient(90deg,#e6ebf4 1px,transparent 1px);background-size:24px 24px}.canvas-wrap.dots{background-color:#fff;background-image:radial-gradient(#d5ddec 1px,transparent 1px);background-size:20px 20px}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.canvas-note{position:absolute;bottom:10px;left:12px;color:#8290a8;font-size:10px;pointer-events:none}.below-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}.below-tools .btn{font-size:12px}.panel{margin-top:22px;padding:20px;border-radius:20px;background:#151e35;border:1px solid var(--line)}.panel h3{margin:0 0 14px}.uploadbox{border:1px dashed #64769a;padding:25px;border-radius:16px;text-align:center;color:var(--muted)}.uploadbox input{max-width:100%;margin-top:12px}.saved-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}.saved-item{background:#202c48;border:1px solid var(--line);padding:13px;border-radius:13px}.saved-item strong{display:block;margin-bottom:8px}.saved-item small{color:var(--muted)}.modal{position:fixed;inset:0;background:#030817c9;display:grid;place-items:center;padding:18px;z-index:20}.modalbox{width:min(520px,100%);background:#19243e;border:1px solid #526183;border-radius:22px;padding:22px;box-shadow:var(--shadow)}.modalbox h3{margin-top:0}.settingrow{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);gap:12px}.settingrow select{background:#0e172c;color:white;border:1px solid #526183;padding:7px;border-radius:8px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#e8f5ff;color:#15213b;padding:10px 17px;border-radius:12px;box-shadow:var(--shadow);z-index:40;font-size:13px}.pdf-frame{width:100%;height:600px;border:0;border-radius:12px;background:white}.footer{text-align:center;color:#71809e;font-size:11px;padding:30px 0 10px}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.hero{padding:25px}.app{padding:13px}.topbar{align-items:flex-start}.canvas-wrap{height:58vh;min-height:330px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr 1fr;gap:8px}.feature{padding:13px}.feature p{font-size:11px}.brand h1{font-size:16px}.top-actions .btn{padding:8px;font-size:11px}.toolbar{gap:6px}.toolbar .tool{padding:7px}.hero h2{font-size:27px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+ <div class="brand"><div class="logo">✎</div><div><h1>MagicBoard <span style="color:var(--cyan)">3D</span></h1><small>استودیوی هوشمند آموزش و یادگیری</small></div></div>
+ <div class="top-actions"><button class="btn" onclick="showSettings()">⚙ تنظیمات</button><button class="btn primary" onclick="goBoard()">＋ تخته جدید</button></div>
+</header>
+<section class="hero">
+ <div class="eyebrow">✦ LEARN • CREATE • INSPIRE</div>
+ <h2>ایده‌هایت را <span style="color:var(--cyan)">روی تخته</span> زنده کن.</h2>
+ <p>یک فضای آموزشی زیبا برای نوشتن، حل تمرین، رسم شکل، نمایش فایل‌های درسی و ضبط تدریس. همه‌چیز در یک محیط ساده و سریع.</p>
+ <div class="hero-buttons"><button class="btn primary" onclick="goBoard()">شروع نوشتن روی تخته ←</button><button class="btn" onclick="document.getElementById('filePanel').scrollIntoView({behavior:'smooth'})">بارگذاری فایل درسی</button></div>
+ <div class="stats"><span><b>۴</b> سبک قلم</span><span><b>۳</b> دسته نماد علمی</span><span><b>∞</b> فضای خلاقیت</span></div>
+</section>
+<div class="section-title"><h3>فضای کار تو</h3><span>یک انتخاب و شروع کن</span></div>
+<section class="cards">
+ <div class="feature" onclick="goBoard()"><div class="ico">✍️</div><h4>تخته جادویی</h4><p>نوشتن، طراحی، فرمول‌نویسی و رسم شکل.</p></div>
+ <div class="feature" onclick="document.getElementById('filePanel').scrollIntoView({behavior:'smooth'})"><div class="ico">📚</div><h4>فایل‌های درسی</h4><p>نمایش فایل‌های PDF و بارگذاری تصویر.</p></div>
+ <div class="feature" onclick="document.getElementById('savedPanel').scrollIntoView({behavior:'smooth'})"><div class="ico">🗂️</div><h4>تخته‌های ذخیره‌شده</h4><p>ذخیره و بازکردن کارهای قبلی.</p></div>
+ <div class="feature" onclick="startRecording()"><div class="ico">🎥</div><h4>ضبط تدریس</h4><p>ضبط صفحه و صدای میکروفون با اجازه مرورگر.</p></div>
+</section>
+
+<section class="workspace" id="board">
+ <div class="workhead"><h3>✦ تخته جادویی من</h3><div class="tools"><button class="tool active" id="drawTool" onclick="setTool('pen',this)">✎ قلم</button><button class="tool" onclick="setTool('eraser',this)">پاک‌کن</button><button class="tool" onclick="undo()">↶ بازگشت</button><button class="tool" onclick="clearBoard()">پاک‌کردن تخته</button></div></div>
+ <div class="toolbar">
+  <label>سبک قلم</label><select id="penStyle" onchange="applyStyle()"><option value="soft">نرم و ملایم</option><option value="fine">ظریف</option><option value="normal" selected>معمولی</option><option value="bold">درشت و خوش‌خط</option></select>
+  <label>رنگ</label><input id="penColor" type="color" value="#172554" aria-label="رنگ قلم">
+  <label>ضخامت</label><input id="penSize" type="range" min="1" max="24" value="4" style="width:90px">
+  <label>صاف‌سازی</label><button class="tool active" id="smoothBtn" onclick="toggleSmooth()">روشن ✓</button>
+  <label>پس‌زمینه</label><select id="paperStyle" onchange="setPaper(this.value)"><option value="plain">سفید</option><option value="grid">جدول‌دار</option><option value="dots">نقطه‌ای</option></select>
+  <label>ابزار شکل</label><select id="shapeTool" onchange="setShape(this.value)"><option value="free">دست‌آزاد</option><option value="line">خط مستقیم</option><option value="arrow">فلش</option><option value="rect">مستطیل</option><option value="circle">دایره</option><option value="triangle">مثلث</option></select>
+ </div>
+ <div class="toolbar"><label>نمادهای ریاضی</label><div class="symbolgroup" id="mathSymbols"></div></div>
+ <div class="toolbar"><label>فیزیک</label><div class="symbolgroup" id="physicsSymbols"></div><label>شیمی</label><div class="symbolgroup" id="chemSymbols"></div></div>
+ <div class="canvas-wrap" id="canvasWrap"><canvas id="boardCanvas"></canvas><div class="canvas-note">MagicBoard • برای نوشتن لمس کن یا با ماوس بکش</div></div>
+ <div class="below-tools">
+  <button class="btn" onclick="document.getElementById('imageInput').click()">🖼 افزودن عکس به تخته</button><input id="imageInput" type="file" accept="image/*" class="hidden">
+  <button class="btn" onclick="saveBoard()">💾 ذخیره تخته</button><button class="btn" onclick="exportPNG()">⬇ خروجی تصویر</button>
+  <button class="btn" id="lockBtn" onclick="toggleLock()">🔒 صفحه قفل</button>
+  <button class="btn" onclick="startRecording()">● شروع ضبط</button><button class="btn danger" onclick="stopRecording()" id="stopRec" disabled>■ توقف ضبط</button>
+  <span id="recStatus" style="font-size:11px;color:#ff9ebd"></span>
+ </div>
+</section>
+
+<section class="panel" id="filePanel">
+ <h3>📚 فایل‌های درسی</h3>
+ <div class="uploadbox">فایل PDF یا تصویر درس را انتخاب کن تا اینجا نمایش داده شود.<br><input type="file" id="pdfInput" accept="application/pdf,image/*"></div>
+ <div id="filePreview" style="margin-top:14px"></div>
+</section>
+<section class="panel" id="savedPanel">
+ <h3>🗂️ تخته‌های ذخیره‌شده</h3><div id="savedList" class="saved-list"><span style="color:var(--muted)">هنوز تخته‌ای ذخیره نشده است.</span></div>
+</section>
+<div class="footer">MagicBoard 3D • ساخته‌شده برای ایده‌های بزرگ ✦</div>
+</div>
+
+<div class="modal hidden" id="settingsModal"><div class="modalbox"><h3>⚙ تنظیمات استودیو</h3>
+ <div class="settingrow"><span>تم برنامه</span><select id="themeSelect" onchange="setTheme(this.value)"><option value="dark">تیره فضایی</option><option value="midnight">آبی نیمه‌شب</option></select></div>
+ <div class="settingrow"><span>نمایش راهنمای تخته</span><select onchange="document.querySelector('.canvas-note').style.display=this.value"><option value="block">روشن</option><option value="none">خاموش</option></select></div>
+ <div class="settingrow"><span>حالت صفحه</span><button class="tool" onclick="toggleLock()">تغییر قفل / آزاد</button></div>
+ <p style="color:var(--muted);font-size:12px;line-height:1.9">اطلاعات تخته‌ها در حافظه همین مرورگر ذخیره می‌شوند. برای نگهداری دائمی، خروجی تصویر بگیر. ضبط صفحه به پشتیبانی مرورگر و اجازه اشتراک‌گذاری صفحه نیاز دارد.</p>
+ <button class="btn primary" onclick="hideSettings()">بستن</button></div></div>
+<div id="toast" class="toast hidden"></div>
+<script>
+const canvas=document.getElementById('boardCanvas'),ctx=canvas.getContext('2d'),wrap=document.getElementById('canvasWrap');
+let strokes=[],current=null,tool='pen',shape='free',smooth=true,locked=true,scale=1,offsetX=0,offsetY=0,recordStream=null,recorder=null,recordedChunks=[],lastPoint=null,pointerStart=null;
+let objects=[],history=[],pdfUrl=null;
+const presets={soft:{size:5,alpha:.62},fine:{size:1.7,alpha:1},normal:{size:4,alpha:1},bold:{size:8,alpha:1}};
+function resizeCanvas(){const r=wrap.getBoundingClientRect(),d=window.devicePixelRatio||1;let old=document.createElement('canvas');old.width=canvas.width;old.height=canvas.height;old.getContext('2d').drawImage(canvas,0,0);canvas.width=Math.round(r.width*d);canvas.height=Math.round(r.height*d);ctx.setTransform(d,0,0,d,0,0);if(old.width&&old.height)ctx.drawImage(old,0,0,old.width,old.height,0,0,r.width,r.height);redraw()}
+window.addEventListener('resize',resizeCanvas);setTimeout(resizeCanvas,100);
+function snapshot(){history.push(canvas.toDataURL());if(history.length>25)history.shift()}
+function redraw(){ctx.clearRect(0,0,canvas.width,canvas.height);ctx.save();ctx.scale(scale,scale);ctx.translate(offsetX,offsetY);strokes.forEach(s=>drawStroke(s));ctx.restore()}
+function drawStroke(s){if(!s.points?.length)return;ctx.save();ctx.strokeStyle=s.color;ctx.fillStyle=s.color;ctx.globalAlpha=s.alpha??1;ctx.lineWidth=s.size;ctx.lineCap='round';ctx.lineJoin='round';if(s.tool==='eraser')ctx.globalCompositeOperation='destination-out';const p=s.points;ctx.beginPath();ctx.moveTo(p[0].x,p[0].y);if(s.shape==='free'){if(p.length===1){ctx.lineTo(p[0].x+.1,p[0].y+.1)}else if(smooth&&p.length>2){for(let i=1;i<p.length-1;i++){let mx=(p[i].x+p[i+1].x)/2,my=(p[i].y+p[i+1].y)/2;ctx.quadraticCurveTo(p[i].x,p[i].y,mx,my)}ctx.lineTo(p[p.length-1].x,p[p.length-1].y)}else{p.slice(1).forEach(q=>ctx.lineTo(q.x,q.y))}}else{let a=p[0],b=p[p.length-1];if(s.shape==='line'||s.shape==='arrow'){ctx.lineTo(b.x,b.y);if(s.shape==='arrow'){let ang=Math.atan2(b.y-a.y,b.x-a.x),len=14;ctx.moveTo(b.x,b.y);ctx.lineTo(b.x-len*Math.cos(ang-.5),b.y-len*Math.sin(ang-.5));ctx.moveTo(b.x,b.y);ctx.lineTo(b.x-len*Math.cos(ang+.5),b.y-len*Math.sin(ang+.5))}}if(s.shape==='rect')ctx.rect(a.x,a.y,b.x-a.x,b.y-a.y);if(s.shape==='circle'){let rx=(b.x-a.x)/2,ry=(b.y-a.y)/2;ctx.ellipse(a.x+rx,a.y+ry,Math.abs(rx),Math.abs(ry),0,0,Math.PI*2)}if(s.shape==='triangle'){ctx.moveTo((a.x+b.x)/2,a.y);ctx.lineTo(b.x,b.y);ctx.lineTo(a.x,b.y);ctx.closePath()}}ctx.stroke();ctx.restore()}
+function point(e){let r=canvas.getBoundingClientRect();return{x:(e.clientX-r.left)/scale-offsetX,y:(e.clientY-r.top)/scale-offsetY}}
+canvas.addEventListener('pointerdown',e=>{if(locked&&e.pointerType==='touch'&&e.isPrimary===false)return;if(tool==='pen'||tool==='eraser'){snapshot();current={tool,shape,points:[point(e)],color:document.getElementById('penColor').value,size:tool==='eraser'?22:+document.getElementById('penSize').value,alpha:presets[document.getElementById('penStyle').value].alpha};strokes.push(current);canvas.setPointerCapture(e.pointerId);redraw()}});
+canvas.addEventListener('pointermove',e=>{if(!current)return;current.points.push(point(e));redraw()});
+function finish(){current=null}
+canvas.addEventListener('pointerup',finish);canvas.addEventListener('pointercancel',finish);
+function setTool(t,el){tool=t;document.querySelectorAll('#drawTool,.tools .tool').forEach(x=>x.classList.remove('active'));if(el)el.classList.add('active');if(t==='pen')document.getElementById('drawTool').classList.add('active');canvas.style.cursor=t==='eraser'?'cell':'crosshair'}
+function applyStyle(){let p=presets[document.getElementById('penStyle').value];document.getElementById('penSize').value=p.size}
+function toggleSmooth(){smooth=!smooth;let b=document.getElementById('smoothBtn');b.textContent=smooth?'روشن ✓':'خاموش';b.classList.toggle('active',smooth);redraw()}
+function setShape(v){shape=v;tool='pen';document.getElementById('drawTool').classList.add('active')}
+function setPaper(v){wrap.classList.remove('gridbg','dots');if(v==='grid')wrap.classList.add('gridbg');if(v==='dots')wrap.classList.add('dots')}
+function undo(){if(strokes.length){strokes.pop();redraw()}}
+function clearBoard(){if(confirm('تمام نوشته‌های تخته پاک شود؟')){snapshot();strokes=[];redraw()}}
+function toggleLock(){locked=!locked;let b=document.getElementById('lockBtn');b.textContent=locked?'🔒 صفحه قفل':'🔓 صفحه آزاد';toast(locked?'صفحه قفل شد؛ زوم غیرفعال است.':'صفحه آزاد شد؛ زوم لمسی فعال است.')}
+let touchStart=null;
+wrap.addEventListener('touchstart',e=>{if(locked||e.touches.length!==2)return;e.preventDefault();touchStart={dist:distance(e.touches),scale};},{passive:false});
+wrap.addEventListener('touchmove',e=>{if(locked||!touchStart||e.touches.length!==2)return;e.preventDefault();let next=Math.max(.5,Math.min(3,touchStart.scale*distance(e.touches)/touchStart.dist));scale=next;redraw()},{passive:false});
+wrap.addEventListener('touchend',()=>touchStart=null);
+wrap.addEventListener('wheel',e=>{if(locked)return;e.preventDefault();scale=Math.max(.5,Math.min(3,scale*(e.deltaY<0?1.08:.92)));redraw()},{passive:false});
+function distance(t){return Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY)}
+function addSymbol(s){let x=canvas.width/(window.devicePixelRatio||1)/2,y=canvas.height/(window.devicePixelRatio||1)/2;strokes.push({tool:'pen',shape:'free',points:[{x:x-10,y},{x:x+10,y}],color:document.getElementById('penColor').value,size:3,alpha:1});redraw();toast('برای نماد «'+s+'» از صفحه‌کلید دستگاه یا ابزار متن استفاده کن؛ نماد انتخاب‌شده: '+s)}
+function symbols(id,arr){let el=document.getElementById(id);arr.forEach(s=>{let b=document.createElement('button');b.className='symbol';b.textContent=s;b.title='افزودن نماد';b.onclick=()=>insertText(s);el.appendChild(b)})}
+function insertText(s){let x=canvas.width/(window.devicePixelRatio||1)/2,y=canvas.height/(window.devicePixelRatio||1)/2;let text=prompt('نماد یا فرمول را ویرایش کن:',s);if(text===null)return;ctx.save();ctx.font='30px Arial';ctx.fillStyle=document.getElementById('penColor').value;ctx.fillText(text,x,y);ctx.restore();toast('نماد روی تخته درج شد.')}
+symbols('mathSymbols',['π','√','∞','≠','≈','≤','≥','∑','∫','∠','θ','α','β','Δ','÷','×','±','²','³','¼']);
+symbols('physicsSymbols',['F=ma','v','a','g','E','P','W','λ','ν','Ω','μ','ρ','Δt']);
+symbols('chemSymbols',['H₂O','CO₂','O₂','H₂','NaCl','→','⇌','↑','↓','Δ','pH','mol']);
+document.getElementById('imageInput').addEventListener('change',e=>{let f=e.target.files[0];if(!f)return;let im=new Image(),url=URL.createObjectURL(f);im.onload=()=>{snapshot();let w=canvas.width/(window.devicePixelRatio||1),h=canvas.height/(window.devicePixelRatio||1),ratio=Math.min(w*.7/im.width,h*.7/im.height,1),iw=im.width*ratio,ih=im.height*ratio;ctx.drawImage(im,(w-iw)/2,(h-ih)/2,iw,ih);URL.revokeObjectURL(url);toast('تصویر به تخته اضافه شد')};im.src=url;e.target.value=''});
+function saveBoard(){let name=prompt('برای این تخته یک نام بنویس:','تخته من');if(!name)return;let list=JSON.parse(localStorage.getItem('magicboards')||'[]');list.unshift({name,date:new Date().toLocaleString('fa-IR'),data:canvas.toDataURL()});list=list.slice(0,20);try{localStorage.setItem('magicboards',JSON.stringify(list));renderSaved();toast('تخته ذخیره شد')}catch(e){toast('حافظه مرورگر پر شده؛ خروجی تصویر بگیر.')}}
+function renderSaved(){let list=JSON.parse(localStorage.getItem('magicboards')||'[]'),el=document.getElementById('savedList');el.innerHTML='';if(!list.length){el.innerHTML='<span style="color:var(--muted)">هنوز تخته‌ای ذخیره نشده است.</span>';return}list.forEach((v,i)=>{let d=document.createElement('div');d.className='saved-item';let title=document.createElement('strong');title.textContent=v.name;let small=document.createElement('small');small.textContent=v.date;let row=document.createElement('div');row.style.marginTop='9px';let open=document.createElement('button');open.className='tool';open.textContent='بازکردن';open.onclick=()=>{let im=new Image();im.onload=()=>{ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(im,0,0,canvas.width/(devicePixelRatio||1),canvas.height/(devicePixelRatio||1));toast('تخته باز شد')};im.src=v.data;goBoard()};let del=document.createElement('button');del.className='tool';del.textContent='حذف';del.onclick=()=>{let a=JSON.parse(localStorage.getItem('magicboards')||'[]');a.splice(i,1);localStorage.setItem('magicboards',JSON.stringify(a));renderSaved()};row.append(open,del);d.append(title,small,row);el.appendChild(d)})}
+function exportPNG(){let a=document.createElement('a');a.download='magicboard.png';a.href=canvas.toDataURL('image/png');a.click()}
+document.getElementById('pdfInput').addEventListener('change',e=>{let f=e.target.files[0];if(!f)return;let url=URL.createObjectURL(f),p=document.getElementById('filePreview');if(f.type==='application/pdf')p.innerHTML='<iframe class="pdf-frame"></iframe>';else p.innerHTML='<img style="max-width:100%;border-radius:12px" alt="پیش‌نمایش تصویر">';if(f.type==='application/pdf')p.querySelector('iframe').src=url;else p.querySelector('img').src=url;toast('فایل بارگذاری شد');e.target.value=''});
+async function startRecording(){
+ if(recorder?.state==='recording') return;
+ if(!window.MediaRecorder){toast('این مرورگر ضبط ویدئو را پشتیبانی نمی‌کند.');return}
+ try{
+  let tracks=[];
+  const isMobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  if(!isMobile && navigator.mediaDevices?.getDisplayMedia){
+   recordStream=await navigator.mediaDevices.getDisplayMedia({video:{frameRate:30},audio:true});
+   tracks.push(...recordStream.getVideoTracks());
+   tracks.push(...recordStream.getAudioTracks());
+   try{
+    const mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
+    tracks.push(...mic.getAudioTracks());
+   }catch(e){toast('دسترسی میکروفون داده نشد؛ صدای صفحه در صورت پشتیبانی ضبط می‌شود.')}
+  }else{
+   if(!canvas.captureStream){toast('ضبط تخته در این مرورگر پشتیبانی نمی‌شود.');return}
+   const boardStream=canvas.captureStream(30);
+   tracks.push(...boardStream.getVideoTracks());
+   try{
+    const mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
+    tracks.push(...mic.getAudioTracks());
+   }catch(e){toast('اجازه میکروفون داده نشد؛ ضبط تخته بدون صدا شروع می‌شود.')}
+   toast('حالت موبایل: فقط محتوای تخته و صدای میکروفون ضبط می‌شود.');
+  }
+  recordStream=new MediaStream(tracks);
+  if(!recordStream.getVideoTracks().length) throw Error('تصویر برای ضبط در دسترس نیست');
+  let mime=['video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));
+  recorder=new MediaRecorder(recordStream,mime?{mimeType:mime}:undefined);
+  recordedChunks=[];
+  recorder.ondataavailable=e=>{if(e.data.size)recordedChunks.push(e.data)};
+  recorder.onstop=()=>{
+   let blob=new Blob(recordedChunks,{type:recorder.mimeType||'video/webm'});
+   let url=URL.createObjectURL(blob),a=document.createElement('a');
+   a.href=url;a.download='magicboard-lesson.webm';a.click();
+   setTimeout(()=>URL.revokeObjectURL(url),30000);
+   toast('ویدئوی ضبط‌شده آماده شد');
+  };
+  recorder.start(1000);
+  document.getElementById('stopRec').disabled=false;
+  document.getElementById('recStatus').textContent='● در حال ضبط';
+  if(!isMobile && recordStream.getVideoTracks()[0]) recordStream.getVideoTracks()[0].addEventListener('ended',stopRecording);
+ }catch(e){toast('ضبط شروع نشد: '+e.message)}
+}
+function stopRecording(){if(recorder&&recorder.state!=='inactive')recorder.stop();if(recordStream)recordStream.getTracks().forEach(t=>t.stop());document.getElementById('stopRec').disabled=true;document.getElementById('recStatus').textContent=''}
+function showSettings(){document.getElementById('settingsModal').classList.remove('hidden')}function hideSettings(){document.getElementById('settingsModal').classList.add('hidden')}
+function setTheme(v){document.body.style.background=v==='midnight'?'radial-gradient(ellipse at 15% 5%,#152e68 0,transparent 40%),#070d1d':'radial-gradient(ellipse at 15% 5%,#27336b 0,transparent 35%),radial-gradient(ellipse at 85% 20%,#183e53 0,transparent 30%),var(--bg)'}
+function goBoard(){document.getElementById('board').scrollIntoView({behavior:'smooth'})}
+function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.remove('hidden');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.add('hidden'),3000)}
+renderSaved();applyStyle();
+</script>
+</body>
+</html>
